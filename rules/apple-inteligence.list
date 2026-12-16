@@ -42,4 +42,5 @@ DOMAIN-SUFFIX,oaiusercontent.com
 # DOMAIN,gateway.icloud.com
 
 # Apple Location Services
-# DOMAIN,gspe1-ssl.ls.apple.com
+DOMAIN,gspe1-ssl.ls.apple.com
+
