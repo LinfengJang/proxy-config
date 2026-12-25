@@ -1,11 +1,9 @@
 # ==========================================
-# ChatGPT / OpenAI - Surge Rule Set
+# ChatGPT / OpenAI / Dot - Surge Rule Set
 # ==========================================
 
-# ChatGPT
+# ChatGPT Core
 DOMAIN-SUFFIX,chatgpt.com
-
-# OpenAI
 DOMAIN-SUFFIX,openai.com
 
 # OpenAI Static Resources
@@ -14,24 +12,42 @@ DOMAIN-SUFFIX,oaistatic.com
 # OpenAI User Content / Files
 DOMAIN-SUFFIX,oaiusercontent.com
 
-# OpenAI Legacy / API Related
+# OpenAI Legacy / API Infrastructure
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
+DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 
-# ChatGPT / OpenAI Microsoft Azure Infrastructure
-DOMAIN-SUFFIX,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+# OpenAI Microsoft / Telemetry
+DOMAIN,openai.nel.measure.office.net
 
-# OpenAI Apple Services
-DOMAIN-SUFFIX,openai.nel.measure.office.net
-
-# ChatGPT Voice / Realtime
+# ChatGPT Voice / Realtime / WebRTC
 DOMAIN-SUFFIX,livekit.cloud
-DOMAIN-SUFFIX,host.livekit.cloud
-DOMAIN-SUFFIX,turn.livekit.cloud
 
-# ChatGPT Voice / WebRTC
-DOMAIN-SUFFIX,chatgpt.livekit.cloud
+# ==========================================
+# ChatGPT Feature Flags / Telemetry
+# ==========================================
 
-# OpenAI telemetry / error reporting
 DOMAIN-SUFFIX,statsig.com
 DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,featuregates.org
+DOMAIN-SUFFIX,featureassets.org
+
+# ==========================================
+# ChatGPT Support / Error Reporting
+# ==========================================
+
+DOMAIN-SUFFIX,intercomcdn.com
+DOMAIN-SUFFIX,intercom.io
+DOMAIN,rum.browser-intake-datadoghq.com
+DOMAIN,o33249.ingest.sentry.io
+
+# ==========================================
+# Security / Payment / Infrastructure
+# ==========================================
+
+DOMAIN,js.stripe.com
+DOMAIN,challenges.cloudflare.com
+DOMAIN-SUFFIX,prodregistryv2.org
+
+# ==========================================
+# End of Rule Set
+# ==========================================
